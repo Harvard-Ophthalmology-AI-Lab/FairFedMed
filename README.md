@@ -33,7 +33,7 @@ Fairness-aware FL via SVD-based low-rank adaptation
 
 ## 📦 Dataset
 
-📥 **Download**: [FairFedMed Dataset on Hugging Face](https://huggingface.co/datasets/harvardairobotics/FairFedMed). Here is the [table](https://huggingface.co/datasets/harvardairobotics/PatientOverlap) showing how patients from this dataset overlap with our other medical datasets.
+📥 **Download**: [FairFedMed Dataset on Hugging Face](https://huggingface.co/datasets/harvardairobotics/FairFedMed). Here is the [table](https://huggingface.co/datasets/harvardairobotics/PatientOverlap) showing how patients from this dataset overlap with our other major medical datasets.
 
 ### 🏥 FairFedMed-Oph
 - **Modalities**: Paired 2D SLO fundus images and 3D OCT B-Scans
